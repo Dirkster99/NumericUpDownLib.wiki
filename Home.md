@@ -1,1 +1,12 @@
-Welcome to the NumericUpDownLib wiki!
+The control library in this project implements a number of .Net data type specific controls:
+- [Byte](/source/NumericUpDownLib/ByteUpDown.cs)
+- [Decimal](/source/NumericUpDownLib/DecimalUpDown.cs)
+- [Double](/source/NumericUpDownLib/DoubleUpDown.cs)
+- [Float](/source/NumericUpDownLib/FloatUpDown.cs)
+- [Long](/source/NumericUpDownLib/LongUpDown.cs)
+- [int](/source/NumericUpDownLib/NumericUpDown.cs)
+- [SByte](/source/NumericUpDownLib/SByteUpDown.cs)
+- [Short](/source/NumericUpDownLib/ShortUpDown.cs)
+- [uint](/source/NumericUpDownLib/UIntegerUpDown.cs)
+- [ULong](/source/NumericUpDownLib/ULongUpDown.cs)
+- [UShort](/source/NumericUpDownLib/UShortUpDown.cs)
