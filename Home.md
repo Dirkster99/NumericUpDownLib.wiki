@@ -46,8 +46,9 @@ See also https://github.com/Dirkster99/NumericUpDownLib/issues/2
 ModifierKeys MouseWheelAccelaratorKey { get; set; }
 ```
 
-Gets/sets the accelerator key of type System.Windows.Input.ModifierKeys that
-can be pressed on the keyboard during mouse wheel scrolling over the control.
+Gets/sets the accelerator key of type
+[ModifierKeys](https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.modifierkeys?view=netframework-4.7.2)
+that can be pressed on the keyboard during mouse wheel scrolling over the control.
 Pressing the mousewheel accelerator key results in using `LargeStepSize` property
 as base of increment/decrement steps, while otherwise the `StepSize`
 property is applied as base of increments/decrement steps.
@@ -141,21 +142,3 @@ Gets/sets whether the Increment or Decrement button is currently visible or not.
 ```
 
 Gets or sets the value assigned to the control.
-
-## StepSize
-
-```C#
-<T> StepSize { get; set; }
-```
-
-Gets or sets the step size (actual distance) of increment or decrement step.
-This value should at least be 1 or greater.
-
-## LargeStepSize
-
-```C#
-<T> LargeStepSize { get; set; }
-```
-
-Gets or sets the step size (actual distance) of increment or decrement step.
-This value should at least be 1 or greater.
