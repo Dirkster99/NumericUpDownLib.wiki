@@ -48,8 +48,8 @@ ModifierKeys MouseWheelAccelaratorKey { get; set; }
 
 Gets/sets the accelerator key of type System.Windows.Input.ModifierKeys that
 can be pressed on the keyboard during mouse wheel scrolling over the control.
-Pressing the mousewheel accelerator key results in using NumericUpDownLib.Base.AbstractBaseUpDown`1.LargeStepSize
-as base of increment/decrement steps, while otherwise the NumericUpDownLib.Base.AbstractBaseUpDown`1.StepSize
+Pressing the mousewheel accelerator key results in using `LargeStepSize` property
+as base of increment/decrement steps, while otherwise the `StepSize`
 property is applied as base of increments/decrement steps.
 
 ## SelectAllTextOnFocus
@@ -118,7 +118,7 @@ performs a small increment or decrement of the current value.
 
 Get/set dependency property to define the maximum legal value.
 
-## 
+## MinValue
 
 ```C#
 <T> MinValue { get; set; }
@@ -126,7 +126,7 @@ Get/set dependency property to define the maximum legal value.
 
 Get/set dependency property to define the minimum legal value.
 
-## 
+## IsIncDecButtonsVisible
 
 ```C#
 bool IsIncDecButtonsVisible { get; set; }
