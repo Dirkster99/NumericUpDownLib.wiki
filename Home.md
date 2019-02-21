@@ -15,20 +15,26 @@ Each of these controls implements the properties below (where *T* is the data ty
 
 ## IsReadOnly
 
-`bool IsReadOnly { get; set; }`
+```C#
+bool IsReadOnly { get; set; }
+```
 
 Determines whether the textbox portion of the control is editable (requires additional
 check of bounds) or not.
 
 ## NumberStyle
 
-`NumberStyles NumberStyle { get; set; }`
+```C#
+NumberStyles NumberStyle { get; set; }
+```
 
 Gets/sets the allowed style of a number entered and displayed in the textbox.
 
 ## IsMouseDragEnabled
 
-`bool IsMouseDragEnabled { get; set; }`
+```C#
+bool IsMouseDragEnabled { get; set; }
+```
 
 Gets/sets whether the mouse can be used to increment/decrement the displayed
 value be dragging the mouse over the control.
@@ -36,7 +42,9 @@ See also https://github.com/Dirkster99/NumericUpDownLib/issues/2
 
 ## MouseWheelAccelaratorKey
 
-`ModifierKeys MouseWheelAccelaratorKey { get; set; }`
+```C#
+ModifierKeys MouseWheelAccelaratorKey { get; set; }
+```
 
 Gets/sets the accelerator key of type System.Windows.Input.ModifierKeys that
 can be pressed on the keyboard during mouse wheel scrolling over the control.
@@ -46,28 +54,36 @@ property is applied as base of increments/decrement steps.
 
 ## SelectAllTextOnFocus
 
-`bool SelectAllTextOnFocus { get; set; }`
+```C#
+bool SelectAllTextOnFocus { get; set; }
+```
 
 Gets/sets a dependency property to determine whether all text in the textbox
 should be selected on textbox focus or not.
 
 ## FormatString
 
-`string FormatString { get; set; }`
+```C#
+string FormatString { get; set; }
+```
 
 Gets/sets a .Net FormatString that is applied to the textbox text portion of
 the up down control.
 
 ## IsDisplayLengthFixed
 
-`bool IsDisplayLengthFixed { get; set; }`
+```C#
+bool IsDisplayLengthFixed { get; set; }
+```
 
 Gets/sets whether the textbox portion of the numeric up down control can go grow
 and shrink with its input or whether it should stay with a fixed width.
 
 ## DisplayLength
 
-`byte DisplayLength { get; set; }`
+```C#
+byte DisplayLength { get; set; }
+```
 
 Gets/sets the number of characters to display in the textbox portion of the AbstractBaseUpDown
 control.
@@ -83,3 +99,63 @@ implemented in a deriving class. The place holder is necessary here because the
 default value (usually greater than 1) cannot be formulated with {T}. Gets or
 sets a large step size (actual distance) of increment or decrement step. This
 value should be greater than 1 but at least 1.
+
+## StepSize
+
+```C#
+<T> StepSize { get; set; }
+```
+
+Gets or sets the step size (actual distance) of increment or decrement step.
+This value should at least be 1 or greater and is used whenever the control
+performs a small increment or decrement of the current value.
+
+## MaxValue
+
+```C#
+<T> MaxValue { get; set; }
+```
+
+Get/set dependency property to define the maximum legal value.
+
+## 
+
+```C#
+<T> MinValue { get; set; }
+```
+
+Get/set dependency property to define the minimum legal value.
+
+## 
+
+```C#
+bool IsIncDecButtonsVisible { get; set; }
+```
+
+Gets/sets whether the Increment or Decrement button is currently visible or not.
+
+## Value
+
+```C#
+<T> Value { get; set; }
+```
+
+Gets or sets the value assigned to the control.
+
+## StepSize
+
+```C#
+<T> StepSize { get; set; }
+```
+
+Gets or sets the step size (actual distance) of increment or decrement step.
+This value should at least be 1 or greater.
+
+## LargeStepSize
+
+```C#
+<T> LargeStepSize { get; set; }
+```
+
+Gets or sets the step size (actual distance) of increment or decrement step.
+This value should at least be 1 or greater.
