@@ -11,7 +11,7 @@ The control library in this project implements a number of .Net data type specif
 - <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/ULongUpDown.cs">ULong</a>
 - <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/UShortUpDown.cs">UShort</a>
 
-Each of these numeric controls implements the following properties (where *T* is the data type listed above):
+Each of these controls implements the properties below (where *T* is the data type listed above):
 
 <table border="0">
 <tr>
