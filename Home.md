@@ -13,7 +13,7 @@ The control library in this project implements a number of .Net data type specif
 
 Each of these controls implements the properties below (where *T* is the data type listed above):
 
-<table border="0">
+<table border="0" width="100%">
 <tr>
 <td>Data Type</td><td>Name</td><td>Description</td>
 <tr>
