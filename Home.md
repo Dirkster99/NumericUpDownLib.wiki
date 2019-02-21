@@ -74,8 +74,8 @@ control.
 
 ## LargeStepSize
 
-```c#
-T LargeStepSize { get; set; }
+```C#
+<T> LargeStepSize { get; set; }
 ```
 
 Implements an abstract place holder for a dependency property that should be
