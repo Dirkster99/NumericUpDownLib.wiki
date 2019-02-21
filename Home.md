@@ -13,6 +13,68 @@ The control library in this project implements a number of .Net data type specif
 
 Each of these controls implements the properties below (where *T* is the data type listed above):
 
+## IsMouseDragEnabled
+
+```C#
+bool IsMouseDragEnabled { get; set; }
+```
+
+Gets/sets whether the mouse can be used to increment/decrement the displayed
+value be dragging the mouse over the control.
+See also https://github.com/Dirkster99/NumericUpDownLib/issues/2
+
+## IsIncDecButtonsVisible
+
+```C#
+bool IsIncDecButtonsVisible { get; set; }
+```
+
+Gets/sets whether the Increment or Decrement button is currently visible or not.
+
+## MouseWheelAccelaratorKey
+
+```C#
+ModifierKeys MouseWheelAccelaratorKey { get; set; }
+```
+
+Gets/sets the accelerator key of type
+[ModifierKeys](https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.modifierkeys)
+that can be pressed on the keyboard during mouse wheel scrolling over the control.
+Pressing the mousewheel accelerator key results in using `LargeStepSize` property
+as base of increment/decrement steps, while otherwise the `StepSize`
+property is applied as base of increments/decrement steps.
+
+## LargeStepSize
+
+```C#
+<T> LargeStepSize { get; set; }
+```
+
+Implements an abstract place holder for a dependency property that should be
+implemented in a deriving class. The place holder is necessary here because the
+default value (usually greater than 1) cannot be formulated with {T}. Gets or
+sets a large step size (actual distance) of increment or decrement step. This
+value should be greater than 1 but at least 1.
+
+## StepSize
+
+```C#
+<T> StepSize { get; set; }
+```
+
+Gets or sets the step size (actual distance) of increment or decrement step.
+This value should at least be 1 or greater and is used whenever the control
+performs a small increment or decrement of the current value.
+
+## SelectAllTextOnFocus
+
+```C#
+bool SelectAllTextOnFocus { get; set; }
+```
+
+Gets/sets a dependency property to determine whether all text in the textbox
+should be selected on textbox focus or not.
+
 ## IsReadOnly
 
 ```C#
@@ -28,39 +90,8 @@ check of bounds) or not.
 NumberStyles NumberStyle { get; set; }
 ```
 
-Gets/sets the allowed style of a number entered and displayed in the textbox.
-
-## IsMouseDragEnabled
-
-```C#
-bool IsMouseDragEnabled { get; set; }
-```
-
-Gets/sets whether the mouse can be used to increment/decrement the displayed
-value be dragging the mouse over the control.
-See also https://github.com/Dirkster99/NumericUpDownLib/issues/2
-
-## MouseWheelAccelaratorKey
-
-```C#
-ModifierKeys MouseWheelAccelaratorKey { get; set; }
-```
-
-Gets/sets the accelerator key of type
-[ModifierKeys](https://docs.microsoft.com/en-us/dotnet/api/system.windows.input.modifierkeys?view=netframework-4.7.2)
-that can be pressed on the keyboard during mouse wheel scrolling over the control.
-Pressing the mousewheel accelerator key results in using `LargeStepSize` property
-as base of increment/decrement steps, while otherwise the `StepSize`
-property is applied as base of increments/decrement steps.
-
-## SelectAllTextOnFocus
-
-```C#
-bool SelectAllTextOnFocus { get; set; }
-```
-
-Gets/sets a dependency property to determine whether all text in the textbox
-should be selected on textbox focus or not.
+Gets/sets the allowed [style](https://docs.microsoft.com/en-us/dotnet/api/system.globalization.numberstyles)
+of a number entered and displayed in the textbox.
 
 ## FormatString
 
@@ -89,28 +120,6 @@ byte DisplayLength { get; set; }
 Gets/sets the number of characters to display in the textbox portion of the AbstractBaseUpDown
 control.
 
-## LargeStepSize
-
-```C#
-<T> LargeStepSize { get; set; }
-```
-
-Implements an abstract place holder for a dependency property that should be
-implemented in a deriving class. The place holder is necessary here because the
-default value (usually greater than 1) cannot be formulated with {T}. Gets or
-sets a large step size (actual distance) of increment or decrement step. This
-value should be greater than 1 but at least 1.
-
-## StepSize
-
-```C#
-<T> StepSize { get; set; }
-```
-
-Gets or sets the step size (actual distance) of increment or decrement step.
-This value should at least be 1 or greater and is used whenever the control
-performs a small increment or decrement of the current value.
-
 ## MaxValue
 
 ```C#
@@ -126,14 +135,6 @@ Get/set dependency property to define the maximum legal value.
 ```
 
 Get/set dependency property to define the minimum legal value.
-
-## IsIncDecButtonsVisible
-
-```C#
-bool IsIncDecButtonsVisible { get; set; }
-```
-
-Gets/sets whether the Increment or Decrement button is currently visible or not.
 
 ## Value
 
