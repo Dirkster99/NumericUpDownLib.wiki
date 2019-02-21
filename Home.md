@@ -1,12 +1,12 @@
 The control library in this project implements a number of .Net data type specific controls:
-- [Byte](/source/NumericUpDownLib/ByteUpDown.cs)
-- [Decimal](/source/NumericUpDownLib/DecimalUpDown.cs)
-- [Double](/source/NumericUpDownLib/DoubleUpDown.cs)
-- [Float](/source/NumericUpDownLib/FloatUpDown.cs)
-- [Long](/source/NumericUpDownLib/LongUpDown.cs)
-- [int](/source/NumericUpDownLib/NumericUpDown.cs)
-- [SByte](/source/NumericUpDownLib/SByteUpDown.cs)
-- [Short](/source/NumericUpDownLib/ShortUpDown.cs)
-- [uint](/source/NumericUpDownLib/UIntegerUpDown.cs)
-- [ULong](/source/NumericUpDownLib/ULongUpDown.cs)
-- [UShort](/source/NumericUpDownLib/UShortUpDown.cs)
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/ByteUpDown.cs">Byte</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/DecimalUpDown.cs">Decimal</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/DoubleUpDown.cs">Double</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/FloatUpDown.cs">Float</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/LongUpDown.cs">Long</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/NumericUpDown.cs">int</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/SByteUpDown.cs">SByte</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/ShortUpDown.cs">Short</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/UIntegerUpDown.cs">uint</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/ULongUpDown.cs">ULong</a>
+- <a href="https://github.com/Dirkster99/NumericUpDownLib/tree/master/source/NumericUpDownLib/UShortUpDown.cs">UShort</a>
