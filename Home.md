@@ -21,7 +21,8 @@ bool IsMouseDragEnabled { get; set; }
 
 Gets/sets whether the mouse can be used to increment/decrement the displayed
 value be dragging the mouse over the control.
-See also https://github.com/Dirkster99/NumericUpDownLib/issues/2
+
+See also [#2](https://github.com/Dirkster99/NumericUpDownLib/issues/2).
 
 ## IsIncDecButtonsVisible
 
@@ -99,8 +100,8 @@ of a number entered and displayed in the textbox.
 string FormatString { get; set; }
 ```
 
-Gets/sets a .Net FormatString that is applied to the textbox text portion of
-the up down control.
+Gets/sets a .Net [FormatString](https://docs.microsoft.com/en-us/dotnet/api/system.string.format)
+that is applied to the textbox text portion of the up down control.
 
 ## IsDisplayLengthFixed
 
