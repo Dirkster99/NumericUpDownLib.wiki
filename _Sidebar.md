@@ -1,2 +1,2 @@
 # Technical Details
-- [Data Model](Data-Model)
+- [Class Model](Class-Model)
