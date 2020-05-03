@@ -24,6 +24,25 @@ value be dragging the mouse over the control.
 
 See also [#2](https://github.com/Dirkster99/NumericUpDownLib/issues/2).
 
+## CanMouseDrag
+
+Gets/sets whether small/large step sizes can be incremented/decremented
+both with vertical/horizontal mouse drag moves or,
+whether only horizontal or only vertical mouse drag moves can
+incremented/decremented only in small or only in large values.
+
+Possible Values are:
+- `VerticalOnly`  
+  - A value can be incremented/decremented in small steps using vertical mouse drag moves only.
+
+- `HorizontalOnly`
+  - A value can be incremented/decremented in large steps using horizontal mouse drag moves only.
+
+- `VerticalHorizontal`  
+  - A value can be incremented/decremented in small steps or large steps using vertical or horizontal mouse drag moves at the same time.
+
+See also [#7](https://github.com/Dirkster99/NumericUpDownLib/issues/7).
+
 ## IsIncDecButtonsVisible
 
 ```C#
