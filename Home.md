@@ -43,6 +43,14 @@ Possible Values are:
 
 See also [#7](https://github.com/Dirkster99/NumericUpDownLib/issues/7).
 
+## Command and CommandParameter Binding
+```C#
+ICommand Command { get; set; }
+object CommandParameter  { get; set; }
+```
+
+Gets/Sets a command that can be invoked when a up/down button is clicked.
+
 ## IsIncDecButtonsVisible
 
 ```C#
@@ -163,3 +171,18 @@ Get/set dependency property to define the minimum legal value.
 ```
 
 Gets or sets the value assigned to the control.
+
+## WaterMark
+Gets/sets the watermark style of a number entered and displayed in the textbox.
+
+```C#
+string WaterMark { get; set; }
+```
+
+Verify this feature by opening up one of the demo applications (eg.: [PercentageUpDownDemo.xaml](https://github.com/Dirkster99/NumericUpDownLib/blob/master/source/Demo/UpDownDemoLib/Views/PercentageUpDownDemo.xaml) and add a Watermark string binding:
+![image](https://user-images.githubusercontent.com/2129700/197030571-e7e0a4be-20b3-4e72-8f07-224e2efb3ff8.png)
+
+Start the test application and verify the expectation that the Watermark is shown when the user deletes the complete textbox content:
+![image](https://user-images.githubusercontent.com/2129700/197031256-64564726-3ac6-4812-b976-538083f0db76.png)
+
+
